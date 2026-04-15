@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;700&display=swap');
+
+:root {
+  --canvas: #f6fbf9;
+  --ink-900: #112f28;
+  --ink-700: #284b42;
+  --font-sans: 'Manrope', 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-display: 'Syne', 'Trebuchet MS', sans-serif;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--ink-900);
+  background: var(--canvas);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(229, 245, 238, 0.58) 0%, rgba(246, 251, 249, 0) 30%),
+    var(--canvas);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a,
+button {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #1c5b4c;
+  outline-offset: 2px;
+}
