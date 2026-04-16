@@ -110,7 +110,7 @@ function App() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <p>Free express shipping for orders over $100</p>
+        <p>Free express shipping for orders over $90</p>
         <p>30-day hassle-free returns</p>
       </header>
 
